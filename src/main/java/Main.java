@@ -20,7 +20,7 @@ public class Main {
             System.out.println("\nAll Activities:");
             dao.getAllActivities(userId).forEach(System.out::println);
 
-            System.out.println("\nRecent Activities (limit 5):");
+            System.out.println("\nRecent Activities:  ");
             dao.getRecentActivities(userId, 5).forEach(System.out::println);
 
             Instant now = Instant.now();
